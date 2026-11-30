@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.25</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.25</h2>
+                <ul>
+                    <li>Rapporte: Abacus-Text zeigt die Zeit im Viertelstundenraster der Tour (wie MR) und passt sich automatisch an. Kopf und Total zeigen die verrechnete Zeit der Personen.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 30 Nov 2026 23:25:53 +0100</pubDate>
+            <sparkle:version>213</sparkle:version>
+            <sparkle:shortVersionString>1.42.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.25/KGB-Cockpit-1.42.25.zip"
+                length="73499899"
+                type="application/octet-stream"
+                sparkle:edSignature="7TYenvWIFIkckhpsEpeaJsM7ir50KJbnQtj/0NwZjQ9xWMCUFGawxjWtwMUWp+WhKnd+Da1mvEHPJ1H2YP14DQ==" />
+        </item>
+
+        <item>
             <title>Version 1.42.24</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.24</h2>
