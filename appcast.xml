@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.24</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.24</h2>
+                <ul>
+                    <li>Rundung: Liegt die Zeit nach dem Aufschlag weniger als 5 Minuten über einer Viertelstunde, wird abgerundet (31 Min. → 30).</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 30 Nov 2026 22:19:54 +0100</pubDate>
+            <sparkle:version>212</sparkle:version>
+            <sparkle:shortVersionString>1.42.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.24/KGB-Cockpit-1.42.24.zip"
+                length="73468138"
+                type="application/octet-stream"
+                sparkle:edSignature="A/Ijx7LvjSJ4w1G5Qx0cnGrUT5nmUwy+bN1zqurEQWbTSA3gO+WzsoedSsDeOnINzTE/tfcTZokys1VLG9RUDg==" />
+        </item>
+
+        <item>
             <title>Version 1.42.23</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.23</h2>
