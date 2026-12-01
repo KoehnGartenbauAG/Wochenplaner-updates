@@ -9,6 +9,28 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.28</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.28</h2>
+                <p>Fasst alles seit 1.42.26 zusammen.</p>
+                <ul>
+                    <li>Rapporte: Nach dem Freigeben im Filter «Zu prüfen» springt die Liste zur nächsten Karte statt leer zu bleiben.</li>
+                    <li>Winterdienst › Rapporte › Einsatzübersicht: alle Objekte × Tage (Tag/Woche/Monat), Farben je Art (Schneeräumen, Salzen, Splitt, Kontrollfahrt), Abschnitte Rheintal/Zürich, Klick öffnet den Rapport mit Fotos.</li>
+                    <li>Rapport: keine Anfahrt-Pauschale mehr, wenn eine Grossmaschine im Einsatz steht</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 01 Dec 2026 18:00:05 +0100</pubDate>
+            <sparkle:version>216</sparkle:version>
+            <sparkle:shortVersionString>1.42.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.28/KGB-Cockpit-1.42.28.zip"
+                length="73903417"
+                type="application/octet-stream"
+                sparkle:edSignature="L0zFLDfbSVnJkoDBjOPlEFyS/W65RrME9nlVq8eYoD7JEJgQFCI+6jsCxlwDdmvjbL4BvKR2OitWNF1jF/b2BQ==" />
+        </item>
+
+        <item>
             <title>Version 1.42.25</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.25</h2>
