@@ -9,6 +9,27 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.35</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.35</h2>
+                <p>Fasst alles seit 1.42.34 zusammen.</p>
+                <ul>
+                    <li>Winterdienst-Rapporte: Bei jeder Person steht jetzt die wirklich verrechnete Zeit inklusive Aufschlag und Rundung, gleich wie in der Tabelle und im Total.</li>
+                    <li>Wochenplaner: «Krank» steht jetzt direkt im Schnellmenü bei Büro, Magazin und Diverse.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 15:03:35 +0100</pubDate>
+            <sparkle:version>223</sparkle:version>
+            <sparkle:shortVersionString>1.42.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.35/KGB-Cockpit-1.42.35.zip"
+                length="74006813"
+                type="application/octet-stream"
+                sparkle:edSignature="5/d1TGRUByNtnTlpTt8Hd6TKcrqD3eahvObVDqkiZWVgFAyCqzwbqbIt3ndKQocOqubnLH0Edbq+HqCITfMICA==" />
+        </item>
+
+        <item>
             <title>Version 1.42.33</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.33</h2>
