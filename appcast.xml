@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.37</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.37</h2>
+                <ul>
+                    <li>Winterdienst: Kalender bei Rapporte und Fotos zeigt mit einem Punkt, an welchen Tagen Einsätze bzw. Fotos waren. Doppelklick öffnet nur noch bei den oberen Reitern ein eigenes Fenster.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Sun, 06 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>225</sparkle:version>
+            <sparkle:shortVersionString>1.42.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.37/KGB-Cockpit-1.42.37.zip"
+                length="74099515"
+                type="application/octet-stream"
+                sparkle:edSignature="FiSU50IiRltxiBy5k1X8M/PrzjEfPNZ+YYwWv+/Ixpv6/WPQGAxcvs4ixuPoikC+piFXaJXwhTImsf5KTgCgAw==" />
+        </item>
+
+        <item>
             <title>Version 1.42.36</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.36</h2>
