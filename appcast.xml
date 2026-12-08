@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.38</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.38</h2>
+                <ul>
+                    <li>Winterdienst: Einsatzfenster je Objekt. Tage, an denen nicht geräumt werden darf, sind in der Einsatzübersicht leicht rot; Regeln im Objekt unter «Einsatzfenster», gelten jedes Jahr weiter.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 08 Dec 2026 18:00:09 +0100</pubDate>
+            <sparkle:version>226</sparkle:version>
+            <sparkle:shortVersionString>1.42.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.38/KGB-Cockpit-1.42.38.zip"
+                length="74289993"
+                type="application/octet-stream"
+                sparkle:edSignature="GT2qrFqy96MqcP9ak/Vh9GiUrVRYLtA78Vlz3zk95Dd+KEw5vy5UKyvqNBO39L1GAzp731U35ijxPxWV4TbaDA==" />
+        </item>
+
+        <item>
             <title>Version 1.42.37</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.37</h2>
