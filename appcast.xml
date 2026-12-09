@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.39</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.39</h2>
+                <ul>
+                    <li>Wochenplaner: «Frei» direkt im Schnellmenü der Zelle, unter Krank</li>
+                </ul>
+            ]]></description>
+            <pubDate>Wed, 09 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>227</sparkle:version>
+            <sparkle:shortVersionString>1.42.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.39/KGB-Cockpit-1.42.39.zip"
+                length="74290620"
+                type="application/octet-stream"
+                sparkle:edSignature="mH152zzno9XK9P3xRvI8we9bBhnwnMuyxcrlyMjER0yLM6IwhzAjscoaoXl52lzKZ8xxufHG4mFraUMFsgULBA==" />
+        </item>
+
+        <item>
             <title>Version 1.42.38</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.38</h2>
