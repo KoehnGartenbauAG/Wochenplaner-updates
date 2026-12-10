@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.40</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.40</h2>
+                <ul>
+                    <li>Winterdienst › Gutschriften: Auf der Gutschrift stehen jetzt Zahlungsfrist (30 Tage), Bankverbindung der Partnerfirma und Gutschriftsdatum. IBAN, Bank und Kontoinhaber erfasst man im Firmenblatt der Partnerfirma (Recht Finanzen). Nach der Freigabe geht die Gutschrift als PDF an die Buchhaltung.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Thu, 10 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>228</sparkle:version>
+            <sparkle:shortVersionString>1.42.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.40/KGB-Cockpit-1.42.40.zip"
+                length="74397898"
+                type="application/octet-stream"
+                sparkle:edSignature="Snwna80FMu1jqqdHJ2IH5xrMdBFQJUTMDKfmYwe0n1FqPdCERW131dF0wKgHe6c6q7OGP1GfDLQQbfEDcFRADg==" />
+        </item>
+
+        <item>
             <title>Version 1.42.39</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.39</h2>
