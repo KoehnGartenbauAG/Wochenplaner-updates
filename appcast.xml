@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.41</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.41</h2>
+                <ul>
+                    <li>Winterdienst › Abrechnung › Einnahmen: Zeitraum Total oder Monat wählbar, neues Balkendiagramm «Verdient je Monat», Klick auf einen Balken zeigt den Monat.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 11 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>229</sparkle:version>
+            <sparkle:shortVersionString>1.42.41</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.41/KGB-Cockpit-1.42.41.zip"
+                length="74458337"
+                type="application/octet-stream"
+                sparkle:edSignature="zs10I4sxpqGeF9tPU1hF6Vp3vN2UVo8Qa9DomabA7TZE9y1ih2i+bKBTkayGAl8RBFanc7ejkharkK19WILzAA==" />
+        </item>
+
+        <item>
             <title>Version 1.42.40</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.40</h2>
