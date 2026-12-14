@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.42</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.42</h2>
+                <ul>
+                    <li>Gutschrift Winterdienst: Partner bekommen ihre gearbeitete Zeit (auf 5 Min. aufgerundet), nicht die von Hand gesetzte Kundenzeit.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 14 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>230</sparkle:version>
+            <sparkle:shortVersionString>1.42.42</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.42/KGB-Cockpit-1.42.42.zip"
+                length="74460584"
+                type="application/octet-stream"
+                sparkle:edSignature="MCTwSSB6tJY3Cc1KYtN5KxbfkuxR8Lg9G/k+mE2JCma8nGYO0CPps22/APXf2sSrJvod8IXelhWF9a3Yut2sBw==" />
+        </item>
+
+        <item>
             <title>Version 1.42.41</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.41</h2>
