@@ -9,6 +9,27 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.44</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.44</h2>
+                <p>Fasst alles seit 1.42.43 zusammen.</p>
+                <ul>
+                    <li>IT-Kosten neu je Geschäftsjahr: Kennzahlen, Kostenvorschau, Vergleich mit den Vorjahren, Abos und Verträge</li>
+                    <li>Marketing: Rechnungen und Verträge als PDF direkt an Ausgabe und Kanal ablegen und öffnen.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Tue, 22 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>232</sparkle:version>
+            <sparkle:shortVersionString>1.42.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.44/KGB-Cockpit-1.42.44.zip"
+                length="74745261"
+                type="application/octet-stream"
+                sparkle:edSignature="uB8Z0l+HnyGhmwnEaQbWZ90FI9/zkw3KmSAp3ac0yzqRj8GZFdqXq3lqbflCChPh9NEDOTTfxjiZjzctyZwpBA==" />
+        </item>
+
+        <item>
             <title>Version 1.42.42</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.42</h2>
