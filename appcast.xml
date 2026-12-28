@@ -9,6 +9,25 @@
         <language>de</language>
 
         <item>
+            <title>Version 1.42.45</title>
+            <description><![CDATA[
+                <h2>KGB Cockpit 1.42.45</h2>
+                <ul>
+                    <li>Rapporte: Wird Salz für den Kunden erhöht, behält der Partner in der Gutschrift seine eigene Menge. Häkchen «ohne Aufschlag» je Person. Nicht vereinbarte Kontrollfahrten werden nicht vergütet.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Mon, 28 Dec 2026 18:00:06 +0100</pubDate>
+            <sparkle:version>233</sparkle:version>
+            <sparkle:shortVersionString>1.42.45</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/KoehnGartenbauAG/Wochenplaner-updates/releases/download/v1.42.45/KGB-Cockpit-1.42.45.zip"
+                length="74759850"
+                type="application/octet-stream"
+                sparkle:edSignature="6usDVNFB1Tl1OiIj+wmUYDblaDvgSZ+pM/Di0ryiJmI5LD/HMtsZSRBFYO47wTBTsJEml+3RGU6cedAk/pbzAw==" />
+        </item>
+
+        <item>
             <title>Version 1.42.44</title>
             <description><![CDATA[
                 <h2>KGB Cockpit 1.42.44</h2>
